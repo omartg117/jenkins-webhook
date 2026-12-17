@@ -3,7 +3,7 @@ pipeline {
     stages {
         stage('Test') {
             steps {
-                echo 'Webhook works!'
+                echo 'Automatic build works!'
             }
         }
     }
